@@ -35,7 +35,7 @@ The goal is to understand how text data can be converted into numerical features
 
 ---
 
-## 🤖 Model Evaluation
+## Model Evaluation
 
 ### Train-Test Split Accuracy:
 - ~0.846 (approx.)
@@ -47,7 +47,7 @@ This shows the model is stable and generalizes well across different data splits
 
 ---
 
-## 📈 Key Learnings
+## Key Learnings
 - Text data can be converted into numerical form using vectorization techniques
 - Multinomial Naive Bayes performs well for text classification tasks
 - Cross-validation provides a more reliable estimate of model performance than a single train-test split
@@ -55,14 +55,14 @@ This shows the model is stable and generalizes well across different data splits
 
 ---
 
-## 🧪 Future Improvements
+## Future Improvements
 - Try TF-IDF instead of CountVectorizer
 - Hyperparameter tuning using GridSearchCV
 - Deploy as a web app using Streamlit
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - Python
 - Pandas
 - Scikit-learn
